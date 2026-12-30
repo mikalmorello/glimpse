@@ -1,0 +1,8 @@
+/* Layout only, on purpose. The look of the site is a human design decision. */
+body { font-family: system-ui, sans-serif; line-height: 1.5; margin: 0 auto; max-width: 48rem; padding: 1rem; }
+img, iframe, audio { max-width: 100%; }
+iframe { aspect-ratio: 16 / 9; border: 0; width: 100%; }
+.gallery { display: grid; gap: 1rem; grid-template-columns: repeat(auto-fill, minmax(12rem, 1fr)); padding: 0; list-style: none; }
+.gallery figure { margin: 0; }
+.placeholder { border: 2px dashed; padding: 2rem 1rem; text-align: center; }
+button { font: inherit; padding: 0.5rem 1rem; }

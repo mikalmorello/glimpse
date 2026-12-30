@@ -1,0 +1,10 @@
+node_modules
+dist
+.DS_Store
+*.log
+.env
+.env.*
+*.local
+# originals from parents never go in the repo
+inbox/
+out/

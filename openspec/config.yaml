@@ -1,0 +1,9 @@
+schema: spec-driven
+
+context: |
+  Glimpse (working name): children draw one distinct thing (not only creatures) from a spoken story, rhythmic and rhyming if possible, then see how others
+  drew it. YouTube and podcast from one narration, plus a page per episode.
+  Story, episode and style notes are ideas to try, not specs. Do not treat them as requirements.
+  Creative work (story, narration, art, design, sound) is made by people; AI builds tooling and analysis.
+  Stack: React + Vite (JavaScript), React Router, GitHub Pages, episode data in one JSON file.
+  Version one is small. Later, not specced: levels and age ratings, an upload form.

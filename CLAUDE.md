@@ -1,0 +1,19 @@
+# Glimpse (working name)
+
+Context and plan: `openspec/config.yaml`. Read `STATUS.md` first and update it when things change.
+
+## Working rules
+- The site and videos say openly that AI helped build it, and that design, stories and narration are human
+  (`creditLine` in `site.config.json`). Keep that statement true.
+- Why (owner): children should be hearing human voices and engaging with people, not "AI slop".
+- **Creative work is human:** stories, narration, art, visual design, sound. AI does research, structure,
+  tooling and analysis. Do not write story text or draw artwork. `src/layout.css` is layout only.
+- An assumption is a decision: ask, then record the answer.
+- Smallest testable version first. Levels and age ratings are version two.
+- Anything that costs money or could create a bill needs the owner's approval first.
+- Children: parents submit, first name or none, no faces, location data removed, a person approves each picture.
+  Never commit originals.
+- Features and real decisions start as an OpenSpec change.
+- `main` is the only deploying branch; work on `claude/<topic>` or `feature/<topic>`.
+- Tasks for the owner go in `TODO.md` with a checkbox and in the central tracker.
+- Keep explanations short.

@@ -1,0 +1,26 @@
+{
+  "name": "glimpse",
+  "private": true,
+  "version": "0.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "check": "node scripts/validate-episodes.js",
+    "test": "node --test tests/*.test.js",
+    "build": "npm run check && vite build",
+    "preview": "vite preview",
+    "build:preview": "PREVIEW=1 vite build --outDir out/preview",
+    "add-drawing": "node scripts/add-drawing.js",
+    "make-video": "node scripts/make-video.js"
+  },
+  "dependencies": {
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1",
+    "react-router-dom": "^7.18.8"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-react": "^5.2.0",
+    "sharp": "^0.35.6",
+    "vite": "^7.3.8"
+  }
+}

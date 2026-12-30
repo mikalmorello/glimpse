@@ -1,0 +1,58 @@
+[
+  {
+    "slug": "ship-creature",
+    "title": "Night ship creature (placeholder title)",
+    "published": true,
+    "youtubeId": "",
+    "audio": null,
+    "starterDrawing": null,
+    "drawings": [],
+    "series": "Spooky"
+  },
+  {
+    "slug": "forest-creature",
+    "title": "Forest creature (placeholder title)",
+    "published": true,
+    "youtubeId": "",
+    "audio": null,
+    "starterDrawing": null,
+    "drawings": [],
+    "series": "Spooky"
+  },
+  {
+    "slug": "spooky-story-3",
+    "title": "Spooky story 3 (to be picked)",
+    "published": true,
+    "youtubeId": "",
+    "starterDrawing": null,
+    "drawings": [],
+    "series": "Spooky"
+  },
+  {
+    "slug": "spooky-story-4",
+    "title": "Spooky story 4 (to be picked)",
+    "published": true,
+    "youtubeId": "",
+    "starterDrawing": null,
+    "drawings": [],
+    "series": "Spooky"
+  },
+  {
+    "slug": "spooky-story-5",
+    "title": "Spooky story 5 (to be picked)",
+    "published": true,
+    "youtubeId": "",
+    "starterDrawing": null,
+    "drawings": [],
+    "series": "Spooky"
+  },
+  {
+    "slug": "spooky-story-6",
+    "title": "Spooky story 6 (to be picked)",
+    "published": true,
+    "youtubeId": "",
+    "starterDrawing": null,
+    "drawings": [],
+    "series": "Spooky"
+  }
+]

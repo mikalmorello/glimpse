@@ -17,3 +17,9 @@ Context and plan: `openspec/config.yaml`. Read `STATUS.md` first and update it w
 - `main` is the only deploying branch; work on `claude/<topic>` or `feature/<topic>`.
 - Tasks for the owner go in `TODO.md` with a checkbox and in the central tracker.
 - Keep explanations short.
+
+## Shared standards and checklist
+Before working here, read the private `standards` repo: `STANDARDS.md` (rules and the owner's preferences),
+`PROJECTS.md` and `CHECKLIST.md`. If you cannot reach it, say so instead of guessing.
+This project's own requirements are in `openspec/`. If the project departs from either, write it down here with
+the reason and tell the owner.

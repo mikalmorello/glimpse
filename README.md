@@ -26,6 +26,6 @@ On a free GitHub plan, Pages needs the repo to stay **public**.
   and `podcastFeedBaseUrl` in `site.config.json`. The build writes `feed.xml`.
 
 ## Read next
-`STATUS.md` (where things stand), `TODO.md`, `docs/`.
+`STATUS.md` (where things stand), `TASKS.md`, `docs/`.
 
 Order of work: `docs/roadmap.md`.

@@ -15,7 +15,7 @@ Context and plan: `openspec/config.yaml`. Read `STATUS.md` first and update it w
   Never commit originals.
 - Features and real decisions start as an OpenSpec change.
 - `main` is the only deploying branch; work on `claude/<topic>` or `feature/<topic>`.
-- Tasks for the owner go in `TODO.md` with a checkbox and in the central tracker.
+- Tasks for the owner go in `TASKS.md` with a checkbox and in the central tracker.
 - Keep explanations short.
 
 ## Shared standards and checklist
@@ -26,3 +26,7 @@ the reason and tell the owner.
 
 - Before a pull request is merged or closed, write its decisions and context into `openspec/` (small fixes:
   `STATUS.md`) and open issues for what is left. The session archives when the pull request closes.
+
+## Tasks and files
+- Keep `TASKS.md` current: prioritized by phase, ticked when done.
+- `design/` is not in git. Check for it before deleting, moving or re-cloning anything, and keep it.

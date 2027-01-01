@@ -8,3 +8,4 @@ dist
 # originals from parents never go in the repo
 inbox/
 out/
+/design/

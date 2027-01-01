@@ -1,3 +1,5 @@
+> Background detail. Open work is tracked in `TASKS.md`.
+
 # To-do
 
 Order of work: `docs/roadmap.md`.

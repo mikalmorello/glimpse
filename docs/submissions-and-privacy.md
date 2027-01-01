@@ -1,6 +1,6 @@
 # Drawings from children
 
-Not legal advice. Check the official YouTube and FTC (COPPA) rules before taking public submissions.
+Not legal advice. The rules and what to do before opening: `childrens-privacy.md`.
 
 - A parent sends the drawing and agrees to it being published. Start with people you know.
 - First name or none. No faces, surnames, school or town.

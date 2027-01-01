@@ -22,4 +22,5 @@ Order of work: `docs/roadmap.md`.
 - [x] `pre-ai` branch: holds the first commit (README only); everything after it was AI-assisted
 - [ ] Time the pauses from the test and adjust `docs/episode-outline.md`
 - [x] Read the official YouTube made-for-kids rules (`docs/platforms.md`)
-- [ ] Confirm the COPPA rules for parent-submitted drawings before any public submissions
+- [x] Read the COPPA rules for parent-submitted drawings and Analytics (`docs/childrens-privacy.md`)
+- [ ] Read the Google Analytics terms for anything about children's sites

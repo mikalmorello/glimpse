@@ -12,31 +12,32 @@ export default function Episode() {
 function EpisodePage({ episode }) {
   const [revealed, setRevealed] = useState(false)
   const { title, youtubeId, audio, starterDrawing, drawings } = episode
+  const hasDrawings = Boolean(starterDrawing || drawings.length)
   const mail = SITE.submissionEmail &&
     `mailto:${SITE.submissionEmail}?subject=${encodeURIComponent(`Drawing for ${title}`)}`
   return (
     <>
       <h1>{title}</h1>
-      {youtubeId
-        ? <iframe title={title} src={`https://www.youtube-nocookie.com/embed/${youtubeId}`} allowFullScreen />
-        : <p className="placeholder">Video goes here</p>}
+      {youtubeId && <iframe title={title} src={`https://www.youtube-nocookie.com/embed/${youtubeId}`} allowFullScreen />}
       {audio && <audio controls src={asset(audio.file)} />}
 
-      <h2>Grown-ups: send a drawing</h2>
-      {mail
-        ? <p><a href={mail}>Email the drawing to us</a>. Leave names and faces out of the picture.</p>
-        : <p>Sending drawings is not open yet.</p>}
+      {mail && (
+        <>
+          <h2>Grown-ups: send a drawing</h2>
+          <p><a href={mail}>Email the drawing to us</a>. Leave names and faces out of the picture.</p>
+        </>
+      )}
 
-      <h2>How others drew it</h2>
-      {!revealed
+      {hasDrawings && <h2>How others drew it</h2>}
+      {hasDrawings && (!revealed
         ? <button onClick={() => setRevealed(true)}>I have finished drawing. Show me!</button>
         : (
           <ul className="gallery">
-            <li>
-              {starterDrawing
-                ? <figure><img src={asset(starterDrawing)} alt={`Our drawing for ${title}`} /><figcaption>Our drawing</figcaption></figure>
-                : <p className="placeholder">Our starter drawing goes here</p>}
-            </li>
+            {starterDrawing && (
+              <li>
+                <figure><img src={asset(starterDrawing)} alt={`Our drawing for ${title}`} /><figcaption>Our drawing</figcaption></figure>
+              </li>
+            )}
             {drawings.map((d) => (
               <li key={d.file}>
                 <figure>
@@ -46,7 +47,7 @@ function EpisodePage({ episode }) {
               </li>
             ))}
           </ul>
-        )}
+        ))}
     </>
   )
 }

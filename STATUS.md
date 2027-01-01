@@ -11,10 +11,11 @@ Updated 2026-12-31.
 | Drawing intake, video and podcast tools | Built | Needs real narration |
 | First test with children | Not started | `docs/first-test.md` |
 | GitHub repo | `mikalmorello/glimpse`, public | `main` holds the project; `pre-ai` the first commit |
-| Publishing | On: `main` deploys to GitHub Pages | Owner reviews the placeholder wording |
+| Publishing | On: `main` deploys to GitHub Pages | Add the first real episode |
 
 ## Decisions
 - 2026-12-31, owner: the whole repo is public, planning notes and history included.
+- 2026-12-31, owner: no filler text on the site. A section (video, sending drawings, gallery) shows only once it has content.
 - Analytics stays off and drawings are not collected until the children's privacy rules are confirmed.
 
 ## Rules (from the owner)

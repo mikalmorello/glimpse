@@ -5,5 +5,5 @@
 | sharp | Strip photo data, resize | In use | Free |
 | ffmpeg | Narration to video | Used by `make-video` | Free |
 | OpenSpec | Specs and changes | In use | Free |
-| GitHub Pages | Hosting | Not switched on (needs a public repo on the free plan) | Free |
+| GitHub Pages | Hosting | In use (needs a public repo on the free plan) | Free |
 | YouTube, podcast host | Publishing | Not set up | Ask before anything paid |

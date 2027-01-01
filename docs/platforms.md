@@ -1,6 +1,6 @@
 # Platform rules and hosting (2026-12-28)
 
-YouTube's help pages were read directly. The COPPA rule text was too; the FTC FAQ and Apple pages were not. Not legal advice.
+YouTube's help pages were read directly. The COPPA rule and FTC FAQ are in `childrens-privacy.md`. Apple pages were not read. Not legal advice.
 
 ## YouTube "made for kids" (official, read 2026-12-28)
 - Our videos should be set **made for kids**: children are the audience, and "stories ... for children" is a
@@ -16,10 +16,7 @@ https://www.ecfr.gov/current/title-16/chapter-I/subchapter-C/part-312
   encouraging a child to submit personal information online".
 - Personal information includes email addresses and a photo, video or audio file with a child's image or voice.
 - Collecting it from a child needs verifiable parental consent first.
-- Claude's reading (not legal advice): ask only grown-ups, in words and page design; no child emails, faces or
-  voices. A drawing a parent chooses to send is then not collected from the child. Get this confirmed before
-  opening to strangers. The FTC FAQ was not readable here:
-  https://www.ftc.gov/business-guidance/resources/complying-coppa-frequently-asked-questions
+- What this means for drawings and Analytics, with the FTC FAQ: `childrens-privacy.md`.
 
 ## Podcast
 - Apple artwork: square, 1400 to 3000 px, JPEG or PNG. https://podtools.cc/apple-podcasts-rss-feed-requirements-checklist/

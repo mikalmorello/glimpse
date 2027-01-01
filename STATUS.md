@@ -15,7 +15,7 @@ Updated 2026-12-31.
 
 ## Decisions
 - 2026-12-31, owner: the whole repo is public, planning notes and history included.
-- Analytics stays off and drawings are not collected until the children's privacy rules are confirmed.
+- Analytics stays off and drawings are not collected until the steps in `docs/childrens-privacy.md` are done.
 
 ## Rules (from the owner)
 - Creative work is human: design, stories and narration. The website and videos say AI assisted development.

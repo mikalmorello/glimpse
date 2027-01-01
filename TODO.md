@@ -6,7 +6,7 @@ Order of work: `docs/roadmap.md`.
 - [ ] Look at the website mock-up and say what to change
 - [ ] Sketch the page design and the animation style
 - [ ] Make a free email address just for drawings
-- [ ] At the computer: make this repo public (Settings, Danger Zone), set Pages source to GitHub Actions, then tell Claude to deploy
+- [x] Make this repo public and set Pages source to GitHub Actions
 - [ ] Listen to one Imagination Draw Along episode with your test listeners and note what they liked
 - [ ] Write the first story: the night ship sea creature. See `docs/episode-outline.md`
 - [ ] Give each of the six videos a title

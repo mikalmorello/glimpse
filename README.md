@@ -14,8 +14,8 @@ The GitHub repo can also be renamed in its settings; the site's address is read 
     npm run build:preview   # a copy that works without a server, for a private preview
 
 ## Publishing
-`.github/workflows/deploy.yml` deploys to GitHub Pages when run by hand from `main`. On a free GitHub plan,
-Pages needs a **public** repo; a private one needs a paid plan, which is the owner's decision.
+`.github/workflows/deploy.yml` deploys to GitHub Pages on every push to `main`, or when run by hand.
+On a free GitHub plan, Pages needs the repo to stay **public**.
 
 ## Add things
 - **Episode:** add an entry to `src/data/episodes.json`.

@@ -1,6 +1,6 @@
 # Status
 
-Updated 2026-12-28.
+Updated 2026-12-31.
 
 ## Where things stand
 | Task | Status | Next step |
@@ -10,8 +10,12 @@ Updated 2026-12-28.
 | Site scaffold (home, episode, reveal, gallery) | Built, unstyled | Owner designs the look |
 | Drawing intake, video and podcast tools | Built | Needs real narration |
 | First test with children | Not started | `docs/first-test.md` |
-| GitHub repo | `mikalmorello/glimpse`, private | `main` holds the project; `pre-ai` the first commit |
-| Publishing | Off (manual workflow) | Owner decides to go public |
+| GitHub repo | `mikalmorello/glimpse`, public | `main` holds the project; `pre-ai` the first commit |
+| Publishing | On: `main` deploys to GitHub Pages | Owner reviews the placeholder wording |
+
+## Decisions
+- 2026-12-31, owner: the whole repo is public, planning notes and history included.
+- Analytics stays off and drawings are not collected until the children's privacy rules are confirmed.
 
 ## Rules (from the owner)
 - Creative work is human: design, stories and narration. The website and videos say AI assisted development.
